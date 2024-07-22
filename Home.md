@@ -1,5 +1,5 @@
 Welcome to the steganography wiki!
-STEGANOGRAPHY
+DAY 3: STEGANOGRAPHY
 
 STEP 1: Open the browser save the one image
 ![image](https://github.com/user-attachments/assets/d6bdc8c9-7f2e-498b-80d1-2536148cf1cf)
